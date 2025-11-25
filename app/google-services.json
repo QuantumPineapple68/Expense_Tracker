@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "810539802956",
+    "firebase_url": "https://sample-cf65e-default-rtdb.firebaseio.com",
+    "project_id": "sample-cf65e",
+    "storage_bucket": "sample-cf65e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810539802956:android:1300cbb5ce36e1c5b8afe9",
+        "android_client_info": {
+          "package_name": "com.nachiket.expensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPK_a1uyXQXFe3QPxd6RVqfRgSmi33Wt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810539802956:android:82b131d9bb4810b6b8afe9",
+        "android_client_info": {
+          "package_name": "com.nachiket.mvvm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPK_a1uyXQXFe3QPxd6RVqfRgSmi33Wt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810539802956:android:716c33f7c3f517c9b8afe9",
+        "android_client_info": {
+          "package_name": "com.nachiket.rev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPK_a1uyXQXFe3QPxd6RVqfRgSmi33Wt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810539802956:android:b26649967cb1a820b8afe9",
+        "android_client_info": {
+          "package_name": "com.nachiket.vivaahaverseassignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPK_a1uyXQXFe3QPxd6RVqfRgSmi33Wt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
